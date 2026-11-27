@@ -260,7 +260,7 @@ export default function Home() {
                 textShadow: '0 2px 12px rgba(0, 0, 0, 0.85)',
                 fontWeight: 400,
               }}>
-                J Måleri Åhus AB är en lokal målerifirma i Åhus som utför invändigt måleri, fasadmålning, tapetsering, spackling och fönstermålning i Åhus och Kristianstad med omnejd. Över 15 års erfarenhet, fasta offerter och 30 % ROT-avdrag.
+                J Måleri Åhus AB är en lokal målerifirma i Åhus som utför invändigt måleri, fasadmålning, tapetsering, spackling och fönstermålning i Åhus och Kristianstad med omnejd, med över 15 års erfarenhet.
               </p>
             </ScrollReveal>
 
