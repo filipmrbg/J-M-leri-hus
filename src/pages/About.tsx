@@ -12,8 +12,8 @@ const container: React.CSSProperties = {
 
 export default function About() {
   usePageTitle(
-    'Om J Måleri Åhus | Måleri och tapetsering i Åhus',
-    'Läs om J Måleri Åhus. Vi utför allt inom invändigt och utvändigt måleri, tapetsering, spackling och fasadrenovering i Åhus/Kristianstad med omnejd.'
+    'Om J Måleri Åhus AB | Lokal målare i Åhus & Kristianstad med 15+ års erfarenhet',
+    'Läs om J Måleri Åhus AB. Lokal målerifirma i Åhus som utför invändigt och utvändigt måleri, tapetsering, spackling och fasadrenovering i Åhus och Kristianstad.'
   );
   return (
     <main style={{ fontFamily: 'var(--font-family)' }}>
@@ -40,7 +40,7 @@ export default function About() {
                 lineHeight: 1.15,
                 letterSpacing: '-0.02em',
               }}>
-                Om J Måleri Åhus
+                Om J Måleri Åhus AB
               </h1>
             </ScrollReveal>
             <ScrollReveal animation="fade-up" delay={150}>
@@ -114,7 +114,7 @@ export default function About() {
                     margin: '0 0 20px 0',
                     fontWeight: 500,
                   }}>
-                    Jag heter Joakim och driver J Måleri Åhus – ett företag med över 15 års erfarenhet inom måleribranschen.
+                    Jag heter Joakim och driver J Måleri Åhus AB, ett företag med över 15 års erfarenhet inom måleribranschen.
                   </p>
                   
                   <p style={{
@@ -123,7 +123,7 @@ export default function About() {
                     lineHeight: 1.8,
                     margin: '0 0 24px 0',
                   }}>
-                    Det jag uppskattar mest med måleriet är detaljerna. Det är ofta där den stora skillnaden sitter. Därför lägger jag alltid ner det lilla extra för att skapa ett resultat som håller högsta kvalitet – både i utförandet och i helhetsintrycket.
+                    Det jag uppskattar mest med måleriet är detaljerna. Det är ofta där den stora skillnaden sitter. Därför lägger jag alltid ner det lilla extra för att skapa ett resultat som håller högsta kvalitet, både i utförandet och i helhetsintrycket.
                   </p>
 
                   {/* Vision Card */}

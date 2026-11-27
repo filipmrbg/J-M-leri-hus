@@ -53,8 +53,8 @@ function blurInput(e: React.FocusEvent<HTMLInputElement | HTMLTextAreaElement | 
 
 export default function Contact() {
   usePageTitle(
-    'Kontakta J Måleri Åhus | Åhus & Kristianstad',
-    'Kontakta J Måleri Åhus. Vi utför allt inom invändigt och utvändigt måleri, tapetsering, spackling och fasadmålning i Åhus/Kristianstad med omnejd. Ring 076-889 97 16.'
+    'Kontakta målare i Åhus & Kristianstad | Fri offert inom 24h | J Måleri Åhus AB',
+    'Kontakta J Måleri Åhus AB för fri offert på invändigt måleri, fasadmålning, tapetsering, spackling och fönstermålning i Åhus och Kristianstad. Ring 076-889 97 16.'
   );
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -212,9 +212,10 @@ export default function Contact() {
                     <ShieldCheck size={22} color="var(--color-primary)" />
                   </div>
                   <div>
-                    <p style={{ margin: '0 0 4px 0', fontWeight: 700, fontSize: '0.9rem', color: 'var(--color-text-dark)' }}>Företagsinformation</p>
+                    <p style={{ margin: '0 0 4px 0', fontWeight: 700, fontSize: '0.9rem', color: 'var(--color-text-dark)' }}>Företagsinformation &amp; Öppettider</p>
                     <p style={{ margin: 0, color: 'var(--color-gray-600)', fontSize: '0.95rem', lineHeight: 1.5 }}>
-                      J Måleri Åhus • Org.nr: 559546-9049 • Godkänd för F-skatt
+                      J Måleri Åhus AB • Org.nr: 559546-9049 • Godkänd för F-skatt<br />
+                      Måndag–Fredag 07:00–16:00
                     </p>
                   </div>
                 </div>

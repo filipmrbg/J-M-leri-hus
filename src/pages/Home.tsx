@@ -7,6 +7,9 @@ import {
   CheckCircle2,
   ArrowRight,
   Star,
+  Clock,
+  Mail,
+  ExternalLink,
 } from 'lucide-react';
 import ScrollReveal from '../components/ScrollReveal';
 import Button from '../components/Button';
@@ -28,38 +31,58 @@ const container: React.CSSProperties = {
 
 const homeFaqItems = [
   {
-    question: 'Kostar det något att få en offert?',
-    answer: 'Nej, vi erbjuder alltid kostnadsfria offerter och rådgivning helt utan förbindelser.',
+    question: 'Kostar det något att få en offert från J Måleri Åhus AB?',
+    answer: 'Nej, J Måleri Åhus AB erbjuder alltid kostnadsfria hembesök, rådgivning och offerter i Åhus och Kristianstad med omnejd helt utan förbindelser.',
   },
   {
-    question: 'Hur fungerar ROT avdraget vid måleri?',
-    answer: 'Som privatperson har du rätt till ROT avdrag som reducerar arbetskostnaden med 30 %. Vi sköter all administration direkt med Skatteverket och drar av beloppet direkt på din faktura.',
+    question: 'Hur fungerar ROT-avdraget vid måleri och tapetsering?',
+    answer: 'Som privatperson har du rätt till 30 % ROT-avdrag på arbetskostnaden vid invändigt måleri, fasadmålning och tapetsering i din bostad. Vi sköter all administration direkt med Skatteverket och drar av beloppet på din faktura.',
+  },
+  {
+    question: 'Vilka orter arbetar ni på runt Åhus och Kristianstad?',
+    answer: 'J Måleri Åhus AB utgår från Åhus och utför måleriarbeten i Åhus, Kristianstad, Yngsjö, Degeberga, Bromölla samt övriga närliggande orter i nordöstra Skåne.',
   },
   {
     question: 'Lämnar ni garanti på utfört måleriarbete?',
-    answer: 'Ja, vi arbetar alltid enligt gällande branschstandard och lämnar garanti på utfört arbete. Garanti på material och färg lämnas av respektive återförsäljare/tillverkare.',
+    answer: 'Ja, vi arbetar alltid enligt gällande branschstandard och lämnar garanti på utfört måleriarbete. Garanti på material och färg lämnas av respektive återförsäljare eller färgtillverkare.',
   },
   {
     question: 'Hjälper ni till med både små och stora måleriprojekt?',
-    answer: 'Ja, vi åtar oss allt från målning av ett enskilt rum eller tapetsering till fullständig fasadmålning och rumsrenovering.',
+    answer: 'Ja, vi åtar oss allt från målning av ett enskilt rum, fönster eller en fondvägg till fullständig fasadmålning, bredspackling och rumsrenovering för både privatpersoner och företag.',
   },
   {
     question: 'Hur går processen till från start till mål?',
-    answer: 'Vi inleder med en dialog kring dina färgval och önskemål, tar fram en tydlig offert och sätter en överenskommen tidsplan innan arbetet påbörjas.',
+    answer: 'Vi börjar med kontakt och ett kostnadsfritt platsbesök där vi går igenom underlag, kulörer och önskemål. Du får sedan en tydlig offert inom 24 timmar med överenskommen tidsplan innan arbetet påbörjas.',
+  },
+  {
+    question: 'Hur lång tid tar ett invändigt måleriprojekt?',
+    answer: 'Ett enskilt rum tar vanligtvis 2 till 4 arbetsdagar inklusive spackling, slipning och torktider mellan strykningarna. Vid målning av en hel villa eller lägenhet tar vi fram en tydlig tidsplan tillsammans.',
+  },
+  {
+    question: 'När på året är det bäst att måla fasaden i Åhus och Skåne?',
+    answer: 'Den bästa perioden för fasadmålning utomhus i Åhus och Skåne är maj till september när dygnet är torrt och temperaturen ligger över 8 till 10 grader. Hör gärna av dig redan på våren för att boka din plats.',
+  },
+  {
+    question: 'Målar ni även fönster, karmar, dörrar och kök?',
+    answer: 'Ja, vi utför fönstermålning, målning av fönsterkarmar, innerdörrar, lister, dörrfoder och kök med slitstark snickerifärg och noggrant underarbete.',
+  },
+  {
+    question: 'Behöver gamla tapeter tas bort innan omtapetsering eller målning?',
+    answer: 'Om den gamla tapeten sitter fast ordentligt räcker det ibland att skära bort lösa skarvar och spackla eller sätta armeringsduk. Sitter den löst river vi tapeten och bredspacklar väggen slät för ett hållbart resultat.',
   },
 ];
 
 const heroSlides = [
-  { url: '/hero-slides/slide-1.webp', alt: 'J Måleri Åhus professionellt måleri' },
-  { url: '/hero-slides/slide-2.webp', alt: 'Invändigt måleri och tapetsering' },
-  { url: '/hero-slides/slide-3.webp', alt: 'Högklassigt måleriarbete med perfekt finish' },
-  { url: '/hero-slides/slide-4.webp', alt: 'Fasadmålning och träskydd i Åhus' },
+  { url: '/hero-slides/slide-1.webp', alt: 'J Måleri Åhus AB, målare i Åhus och Kristianstad' },
+  { url: '/hero-slides/slide-2.webp', alt: 'Invändigt måleri och tapetsering i Åhus' },
+  { url: '/hero-slides/slide-3.webp', alt: 'Spackling och måleriarbete med hög finish i Kristianstad' },
+  { url: '/hero-slides/slide-4.webp', alt: 'Fasadmålning och trävård av villa i Åhus' },
 ];
 
 export default function Home() {
   usePageTitle(
-    'J Måleri Åhus | Måleri och tapetsering i Åhus & Kristianstad',
-    'J Måleri Åhus utför allt inom invändigt och utvändigt måleri, tapetsering, spackling och fasadmålning i Åhus/Kristianstad med omnejd för privatpersoner och företag. Kontakta oss för fri offert!'
+    'Målare i Åhus & Kristianstad | Invändigt måleri, fasadmålning, tapetsering, spackling & fönstermålning nära dig | J Måleri Åhus AB med högsta kvalitet och 30 % ROT-avdrag',
+    'J Måleri Åhus AB är en lokal målerifirma i Åhus med över 15 års erfarenhet. Vi utför invändigt måleri, fasadmålning, tapetsering, spackling och fönstermålning i Åhus och Kristianstad. Begär fri offert!'
   );
 
   const heroBgRef = useRef<HTMLDivElement>(null);
@@ -91,7 +114,7 @@ export default function Home() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  
+
 
   return (
     <main style={{ fontFamily: 'var(--font-family)' }}>
@@ -209,35 +232,35 @@ export default function Home() {
               </span>
             </ScrollReveal>
 
-            {/* Headline (H1) based on Insta bio */}
+            {/* Headline (H1) – Primary category + city */}
             <ScrollReveal animation="fade-up" delay={200} duration={0.8}>
               <h1 style={{
                 fontFamily: "'Outfit', sans-serif",
                 color: '#ffffff',
-                fontSize: 'clamp(1.75rem, 3.6vw, 2.9rem)',
+                fontSize: 'clamp(1.95rem, 4vw, 3.2rem)',
                 fontWeight: 700,
-                lineHeight: 1.2,
-                letterSpacing: '-0.01em',
+                lineHeight: 1.18,
+                letterSpacing: '-0.015em',
                 margin: '0 0 14px 0',
                 textShadow: '0 3px 20px rgba(0, 0, 0, 0.75), 0 1px 4px rgba(0, 0, 0, 0.9)',
               }}>
-                Professionellt måleri för privatpersoner & företag
+                Målare i Åhus &amp; Kristianstad
               </h1>
             </ScrollReveal>
 
-            {/* Subtitle / Description - Clean, grounded & high quality */}
+            {/* Subtitle / First 100 words – Self-contained AI-liftable sentences */}
             <ScrollReveal animation="fade-up" delay={300} duration={0.8}>
               <p style={{
                 fontFamily: "'Outfit', 'Plus Jakarta Sans', sans-serif",
                 color: 'rgba(255, 255, 255, 0.92)',
                 fontSize: 'clamp(0.95rem, 1.4vw, 1.1rem)',
                 lineHeight: 1.55,
-                maxWidth: '560px',
+                maxWidth: '620px',
                 margin: '0 auto 28px auto',
                 textShadow: '0 2px 12px rgba(0, 0, 0, 0.85)',
                 fontWeight: 400,
               }}>
-                Allt inom invändig och utvändig målning samt tapetsering i Åhus/Kristianstad med omnejd. Noggrant utfört med högsta kvalitet och personlig service.
+                J Måleri Åhus AB är en lokal målerifirma i Åhus som utför invändigt måleri, fasadmålning, tapetsering, spackling och fönstermålning i Åhus och Kristianstad med omnejd. Över 15 års erfarenhet, fasta offerter och 30 % ROT-avdrag.
               </p>
             </ScrollReveal>
 
@@ -323,7 +346,7 @@ export default function Home() {
                   margin: 0,
                   lineHeight: 1.18,
                 }}>
-                  Måleritjänster med fokus på kvalitet
+                  Invändigt måleri, fasadmålning &amp; tapetsering i Åhus och Kristianstad
                 </h2>
               </ScrollReveal>
             </div>
@@ -448,7 +471,7 @@ export default function Home() {
                   lineHeight: 1.2,
                   margin: '0 0 14px 0',
                 }}>
-                  Din lokala målerifirma i Åhus med omnejd
+                  Din lokala målerifirma i Åhus och Kristianstad
                 </h2>
               </ScrollReveal>
               <ScrollReveal animation="scale-x-left" delay={200} duration={0.6}>
@@ -461,7 +484,7 @@ export default function Home() {
                   lineHeight: 1.75,
                   margin: '0 0 32px 0',
                 }}>
-                  J Måleri Åhus har sin bas i Åhus och utför allt inom invändigt och utvändigt måleri, tapetsering, spackling och fasadrenovering för både privatpersoner och företag. Vi kombinerar gediget hantverkskunnande med moderna kvalitetsfärger och noggrannhet i varje penseldrag – så att du får ett perfekt och hållbart resultat från start till mål.
+                  J Måleri Åhus AB utgår från Åhus och hjälper privatpersoner, bostadsrättsföreningar och företag i Åhus, Kristianstad, Yngsjö, Degeberga och Bromölla med invändigt och utvändigt måleri, tapetsering, bredspackling, fönstermålning och fasadrenovering. Vi kombinerar över 15 års hantverkskunnande med kvalitetsfärger och noggrannhet i varje penseldrag, för ett perfekt och hållbart resultat från start till mål.
                 </p>
               </ScrollReveal>
               <ScrollReveal animation="fade-right" duration={0.8} delay={200}>
@@ -709,33 +732,39 @@ export default function Home() {
 
             <div>
               <ScrollReveal animation="fade-left" delay={100}>
-                <div style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '10px',
-                  fontSize: '0.92rem',
-                  color: '#4b5563',
-                  fontWeight: 500,
-                  background: '#ffffff',
-                  padding: '10px 18px',
-                  borderRadius: '50px',
-                  border: '1px solid #e2e8f0',
-                  boxShadow: '0 2px 8px rgba(15, 23, 42, 0.04)',
-                }}>
+                <a
+                  href="https://www.google.com/maps?cid=8294812497722990006"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '10px',
+                    fontSize: '0.92rem',
+                    color: '#4b5563',
+                    fontWeight: 500,
+                    background: '#ffffff',
+                    padding: '10px 18px',
+                    borderRadius: '50px',
+                    border: '1px solid #e2e8f0',
+                    boxShadow: '0 2px 8px rgba(15, 23, 42, 0.04)',
+                    textDecoration: 'none',
+                  }}
+                >
                   <svg viewBox="0 0 24 24" width="18" height="18" style={{ flexShrink: 0 }}>
                     <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v3.92h6.69a5.74 5.74 0 0 1-2.49 3.77v3.13h4.01c2.34-2.16 3.69-5.32 3.69-8.75z" />
                     <path fill="#34A853" d="M12 24c3.24 0 5.97-1.08 7.96-2.91l-4.01-3.13c-1.11.75-2.53 1.19-3.95 1.19-3.04 0-5.61-2.05-6.53-4.82H1.31v3.23A12 12 0 0 0 12 24z" />
                     <path fill="#FBBC05" d="M5.47 14.33A7.16 7.16 0 0 1 5 12c0-.8.14-1.58.39-2.33V6.44H1.31A11.96 11.96 0 0 0 0 12c0 2.05.52 4 1.31 5.67l4.16-3.34z" />
                     <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.22 0 12 0A12 12 0 0 0 1.31 6.44l4.16 3.23a7.18 7.18 0 0 1 6.53-4.92z" />
                   </svg>
-                  <span style={{ fontWeight: 700, color: '#111827' }}>5.0 / 5</span>
+                  <span style={{ fontWeight: 700, color: '#111827' }}>5,0 / 5</span>
                   <div style={{ display: 'flex', gap: '2px' }}>
                     {Array.from({ length: 5 }).map((_, i) => (
                       <Star key={i} size={15} fill="#FBBC05" color="#FBBC05" />
                     ))}
                   </div>
-                  <span style={{ color: 'var(--color-gray-600)', fontSize: '0.85rem' }}>på Google</span>
-                </div>
+                  <span style={{ color: 'var(--color-gray-600)', fontSize: '0.85rem' }}>9 omdömen på Google</span>
+                </a>
               </ScrollReveal>
             </div>
           </div>
@@ -771,6 +800,164 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── SECTION 9: SERVICEOMRÅDE, NAP & GOOGLE MAPS-KARTA ──── */}
+      <section
+        id="omrade"
+        style={{
+          background: '#ffffff',
+          padding: 'clamp(64px, 8vw, 100px) 0',
+          borderTop: '1px solid #e2e8f0',
+        }}
+      >
+        <div style={container}>
+          <div
+            className="two-col"
+            style={{
+              display: 'grid',
+              gridTemplateColumns: '1fr 1.15fr',
+              gap: '48px',
+              alignItems: 'center',
+            }}
+          >
+            {/* Left: Exact NAP & Service Areas matching GBP */}
+            <ScrollReveal animation="fade-right">
+              <div>
+                <span style={{
+                  color: 'var(--color-primary)',
+                  fontWeight: 700,
+                  fontSize: '0.82rem',
+                  letterSpacing: '0.08em',
+                  textTransform: 'uppercase',
+                  display: 'block',
+                  marginBottom: '8px',
+                }}>
+                  Här hittar du oss
+                </span>
+                <h2 style={{
+                  color: 'var(--color-text-dark)',
+                  fontWeight: 800,
+                  fontSize: 'clamp(1.8rem, 3vw, 2.4rem)',
+                  letterSpacing: '-0.025em',
+                  lineHeight: 1.2,
+                  margin: '0 0 14px 0',
+                }}>
+                  Målare i Åhus, Kristianstad &amp; nordöstra Skåne
+                </h2>
+                <p style={{
+                  color: 'var(--color-gray-600)',
+                  fontSize: '0.98rem',
+                  lineHeight: 1.7,
+                  margin: '0 0 24px 0',
+                }}>
+                  J Måleri Åhus AB utgår från Åhus och utför måleri-, spacklings- och tapetseringsarbeten i Åhus, Kristianstad, Yngsjö, Degeberga och Bromölla med omnejd.
+                </p>
+
+                <div style={{
+                  background: '#f8fafc',
+                  border: '1px solid #e2e8f0',
+                  borderRadius: '18px',
+                  padding: '22px 24px',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '14px',
+                  marginBottom: '24px',
+                }}>
+                  <div style={{ fontWeight: 700, color: 'var(--color-text-dark)', fontSize: '1.05rem' }}>
+                    J Måleri Åhus AB
+                  </div>
+
+                  <a
+                    href="tel:0768899716"
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '10px',
+                      color: 'var(--color-text-dark)',
+                      fontWeight: 600,
+                      fontSize: '0.95rem',
+                      textDecoration: 'none',
+                    }}
+                  >
+                    <Phone size={18} color="var(--color-primary)" style={{ flexShrink: 0 }} />
+                    <span>076-889 97 16</span>
+                  </a>
+
+                  <a
+                    href="mailto:Info@jmaleri.se"
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '10px',
+                      color: 'var(--color-gray-600)',
+                      fontSize: '0.95rem',
+                      textDecoration: 'none',
+                    }}
+                  >
+                    <Mail size={18} color="var(--color-primary)" style={{ flexShrink: 0 }} />
+                    <span>Info@jmaleri.se</span>
+                  </a>
+
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--color-gray-600)', fontSize: '0.95rem' }}>
+                    <MapPin size={18} color="var(--color-primary)" style={{ flexShrink: 0 }} />
+                    <span>Serviceområde: Åhus, Kristianstad, Yngsjö, Degeberga &amp; Bromölla</span>
+                  </div>
+
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--color-gray-600)', fontSize: '0.95rem' }}>
+                    <Clock size={18} color="var(--color-primary)" style={{ flexShrink: 0 }} />
+                    <span>Öppettider: Måndag–Fredag 07:00–16:00</span>
+                  </div>
+                </div>
+
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '14px', alignItems: 'center' }}>
+                  <Button variant="primary" href="/kontakt">
+                    Begär fri offert
+                  </Button>
+                  <a
+                    href="https://www.google.com/maps?cid=8294812497722990006"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '6px',
+                      color: 'var(--color-primary)',
+                      fontWeight: 700,
+                      fontSize: '0.92rem',
+                      textDecoration: 'none',
+                    }}
+                  >
+                    Visa vår Google-profil <ExternalLink size={15} />
+                  </a>
+                </div>
+              </div>
+            </ScrollReveal>
+
+            {/* Right: Embedded GBP Google Maps */}
+            <ScrollReveal animation="fade-left" delay={120}>
+              <div style={{
+                borderRadius: '24px',
+                overflow: 'hidden',
+                border: '1px solid #e2e8f0',
+                boxShadow: '0 14px 36px rgba(15, 23, 42, 0.08)',
+                background: '#f8fafc',
+                height: '380px',
+              }}>
+                <iframe
+                  title="J Måleri Åhus AB på Google Maps"
+                  src="https://maps.google.com/maps?q=J%20M%C3%A5leri%20%C3%85hus%20AB%20%C3%85hus&cid=8294812497722990006&t=&z=11&ie=UTF8&iwloc=B&output=embed"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0, display: 'block' }}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
       {/* ── SOCIAL MEDIA BANNER ─────────────────────────────────── */}
       <SocialBanner />
 
@@ -784,7 +971,7 @@ export default function Home() {
           align-items: flex-start;
           justify-content: center;
         }
-.step-arrow {
+        .step-arrow {
           display: flex;
           align-items: center;
           justify-content: center;

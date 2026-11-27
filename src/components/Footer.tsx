@@ -1,11 +1,11 @@
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Instagram, Facebook, Mail, Phone, MapPin } from 'lucide-react';
+import { Instagram, Facebook, Mail, Phone, MapPin, Clock } from 'lucide-react';
 import images from '../data/images';
 import services from '../data/services';
 
 const socialIcons = [
   { Icon: Instagram, label: 'Instagram', href: 'https://www.instagram.com/j.maleri' },
-  { Icon: Facebook, label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61584749818333&ref=PROFILE_EDIT_xav_ig_profile_page_web#' },
+  { Icon: Facebook, label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61584749818333' },
 ];
 
 export default function Footer() {
@@ -51,7 +51,7 @@ export default function Footer() {
               </Link>
             </div>
             <p style={{ color: 'var(--color-gray-600)', fontSize: '0.9rem', lineHeight: 1.7, margin: '0 0 20px 0' }}>
-              J Måleri Åhus utför allt inom invändigt och utvändigt måleri, tapetsering, spackling och fasadmålning med högsta kvalitet och yrkesstolthet i Åhus/Kristianstad med omnejd.
+              J Måleri Åhus AB utför allt inom invändigt och utvändigt måleri, tapetsering, spackling, fönstermålning och fasadmålning med högsta kvalitet i Åhus och Kristianstad med omnejd.
             </p>
             <div style={{ display: 'flex', gap: '12px' }}>
               {socialIcons.map(({ Icon, label, href }) => (
@@ -149,7 +149,16 @@ export default function Footer() {
                 <div className="footer-contact-icon">
                   <MapPin size={16} strokeWidth={2} />
                 </div>
-                <span>Åhus • Kristianstad med omnejd</span>
+                <span>Åhus &amp; Kristianstad med omnejd</span>
+              </div>
+
+              <div
+                className="footer-contact-static"
+              >
+                <div className="footer-contact-icon">
+                  <Clock size={16} strokeWidth={2} />
+                </div>
+                <span>Mån–Fre 07:00–16:00</span>
               </div>
             </div>
           </div>
@@ -171,9 +180,17 @@ export default function Footer() {
           }}
         >
           <div style={{ display: 'flex', gap: '16px', alignItems: 'center', color: 'var(--color-gray-600)', fontSize: '0.875rem', flexWrap: 'wrap' }}>
-            <span>© 2026 - J Måleri Åhus</span>
+            <span>© 2026 J Måleri Åhus AB</span>
             <span>Org.nr: 559546-9049</span>
             <span>Godkänd för F-skatt</span>
+            <a
+              href="https://www.google.com/maps?cid=8294812497722990006"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: 'var(--color-primary)', textDecoration: 'none', fontWeight: 600 }}
+            >
+              Google Maps ↗
+            </a>
           </div>
         </div>
       </div>

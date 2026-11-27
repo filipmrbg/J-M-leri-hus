@@ -14,16 +14,15 @@ const container: React.CSSProperties = {
 
 export default function ServicesOverview() {
   usePageTitle(
-    'Våra Tjänster | J Måleri Åhus',
-    'Utforska våra måleritjänster: Invändigt måleri, utvändigt måleri & fasad samt tapetsering i Åhus/Kristianstad med omnejd.'
+    'Måleritjänster i Åhus & Kristianstad | Invändigt måleri, fasadmålning & tapetsering | J Måleri Åhus AB',
+    'Utforska måleritjänster från J Måleri Åhus AB: Invändigt måleri, fasadmålning, fönstermålning, spackling och tapetsering i Åhus och Kristianstad med omnejd.'
   );
 
   const { hash } = useLocation();
 
   useEffect(() => {
     if (hash) {
-      let id = hash.replace('#', '');
-      if (id === 'fasadmalning') id = 'utvandigt-maleri';
+      const id = hash.replace('#', '');
       const attempt = () => {
         const element = document.getElementById(id);
         if (element) {

@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
-const LOGO_ABSOLUTE_URL = 'https://raw.githubusercontent.com/filipmrbg/J-M-leri-hus/main/public/og-image.png';
+const LOGO_ABSOLUTE_URL = 'https://jmaleri.se/og-image.png';
 
 export function usePageTitle(title: string, description?: string) {
   const { pathname } = useLocation();
@@ -11,7 +11,7 @@ export function usePageTitle(title: string, description?: string) {
     document.title = title;
 
     // 2. Update Description
-    const defaultDesc = "J Måleri Åhus utför allt inom invändigt och utvändigt måleri, tapetsering, spackling och fasadmålning i Åhus/Kristianstad med omnejd för privatpersoner och företag. Kontakta oss för fri offert!";
+    const defaultDesc = "J Måleri Åhus AB är en lokal målerifirma i Åhus med över 15 års erfarenhet. Vi utför invändigt måleri, fasadmålning, tapetsering, spackling och fönstermålning i Åhus och Kristianstad med omnejd.";
     const activeDesc = description || defaultDesc;
     
     let metaDescription = document.querySelector('meta[name="description"]');
